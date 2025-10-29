@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "npm install --prefix BACK-END && npm install --prefix FRONT-END && npm run build --prefix FRONT-END",
-    "start": "npm run start --prefix BACK-END"
+    "build": "node init && npm install --prefix BACK-END && npm install --prefix FRONT-END && npm run build --prefix FRONT-END",
+    "start": "node init && npm run start --prefix BACK-END"
   },
   "repository": {
     "type": "git",
